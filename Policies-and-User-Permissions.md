@@ -4,8 +4,8 @@ _This project uses Resource-Based Authorization with Action Policy gem_
 
 
 | Action       | User Role |
-----------------------------
+|--------------|-----------|
 |              | customer  |
-| index        |&#9745;    |
+| index        | &#9745;   |
 | show         | &#9745;   |
 | select_store | &#9745;   |
