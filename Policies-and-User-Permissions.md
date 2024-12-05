@@ -17,5 +17,5 @@ __ProductController__
 |              | All Roles | staff | product editor |
 | index        | &#9746;   |&#9745;| &#9745;        |
 | show         | &#9745;   |       |                |
-| create       | &#9746;   |       |                |
+| create       | &#9746;   |       |&#9745;         |
 | add_to_basket| &#9745;   |       |                |
